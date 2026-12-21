@@ -19,7 +19,7 @@ dependencies {
     implementation("io.ktor:ktor-server-core:${ktorVersjon}")
     implementation("io.ktor:ktor-server-netty:${ktorVersjon}")
     implementation("io.ktor:ktor-server-metrics-micrometer:$ktorVersjon")
-    implementation("io.micrometer:micrometer-registry-prometheus:1.18.0")
+    implementation("io.micrometer:micrometer-registry-prometheus:1.18.1")
     runtimeOnly("ch.qos.logback:logback-classic:1.6.10")
     runtimeOnly("net.logstash.logback:logstash-logback-encoder:9.0")
 }
