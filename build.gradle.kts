@@ -11,10 +11,6 @@ repositories {
 val ktorVersjon = "3.6.3"
 
 dependencies {
-    testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
-    testImplementation("io.mockk:mockk:1.14.13")
-    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-
     implementation("io.github.oshai:kotlin-logging-jvm:8.0.7")
     implementation("io.ktor:ktor-server-core:${ktorVersjon}")
     implementation("io.ktor:ktor-server-netty:${ktorVersjon}")
@@ -22,6 +18,10 @@ dependencies {
     implementation("io.micrometer:micrometer-registry-prometheus:1.18.1")
     runtimeOnly("ch.qos.logback:logback-classic:1.6.10")
     runtimeOnly("net.logstash.logback:logstash-logback-encoder:9.0")
+
+    testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
+    testImplementation("io.mockk:mockk:1.14.13")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
 java {
